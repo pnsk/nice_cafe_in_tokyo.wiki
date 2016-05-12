@@ -9,8 +9,9 @@
  
 |  | Stars | Description |
 | --- | --- | --- |
-| **Access** | :octocat: :octocat: :octocat: 🐙 🐙 |  |
-| **Wi-Fi** | :octocat: :octocat: :octocat: :octocat: :octocat: |  |
+| **Access** | :octocat: :octocat: :octocat: 🐙 🐙 | 15mins? from Shinjuku sta. |
+| **Wi-Fi** | :octocat: :octocat: :octocat: :octocat: :octocat: | very nice 🎇  |
+| **Atmosphere for working** | :octocat: :octocat: :octocat: :octocat: 🐙 | |
 | **Charger** | :octocat: :octocat: :octocat: :octocat: :octocat: |  |
 | **Coffee** |:octocat: :octocat: :octocat: 🐙 🐙 |  |
 | **Food** | ❓ |  |
