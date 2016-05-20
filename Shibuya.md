@@ -6,7 +6,7 @@
 
 - 10:00 open
 - Many developers work here 
-- 💡 Sometimes closed for events.
+- 💡 Sometimes closed for events. Please check [here](http://www.fabcafe.com/tokyo/events/) 
  
 |  | Stars | Description |
 | --- | --- | --- |
