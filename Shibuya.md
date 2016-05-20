@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | **Access** | :octocat: :octocat: 🐙 🐙 🐙 | 15mins 🚶 from Shibuya sta.   |
 | **Wi-Fi** | :octocat: :octocat: :octocat: :octocat: :octocat: | very nice 🎇  |
-| **Atmosphere for working** | :octocat: :octocat: :octocat: :octocat: 🐙 | |
+| **Atmosphere for working** | :octocat: :octocat: :octocat: :octocat: :octocat: | |
 | **Charger** | :octocat: :octocat: :octocat: :octocat: :octocat: |  |
 | **Coffee** |:octocat: :octocat: :octocat: 🐙 🐙 |  |
 | **Food** | :octocat: :octocat: 🐙 🐙 🐙 | good taste but I want more 😄  |
