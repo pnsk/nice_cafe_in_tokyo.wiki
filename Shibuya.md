@@ -33,3 +33,19 @@
 | **Charger** | :octocat: :octocat: 🐙 🐙 🐙 | I didn't know where is chargers.|
 | **Coffee** |:octocat: :octocat: 🐙 🐙 🐙 |  |
 | **Food** | :octocat: :octocat: :octocat: :octocat: 🐙 |   |
+
+
+## [Shibuya City Loungh](http://food.ei-publishing.co.jp/scl/)
+
+
+- 11:00 open
+- at 2nd floor in LOFT
+ 
+|  | Stars | Description |
+| --- | --- | --- |
+| **Access** | :octocat: :octocat: 🐙 🐙 🐙 | 15mins 🚶 from Shibuya sta. |
+| **Wi-Fi** | :octocat: :octocat: :octocat: :octocat: :octocat: |  |
+| **Atmosphere for working** | :octocat: :octocat: :octocat: 🐙 🐙 | few non-smoking area |
+| **Charger** | :octocat: :octocat: :octocat: 🐙 🐙 | sometimes need an extension cord|
+| **Coffee** |:octocat: :octocat: 🐙 🐙 🐙 |  |
+| **Food** |  |   |
