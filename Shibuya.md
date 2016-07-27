@@ -44,7 +44,7 @@
 |  | Stars | Description |
 | --- | --- | --- |
 | **Access** | :octocat: :octocat: 🐙 🐙 🐙 | 15mins 🚶 from Shibuya sta. |
-| **Wi-Fi** | :octocat: :octocat: :octocat: 🐙 🐙 |  |
+| **Wi-Fi** | :octocat: :octocat: 🐙 🐙 🐙 |  |
 | **Atmosphere for working** | :octocat: :octocat: :octocat: 🐙 🐙 | few non-smoking area |
 | **Charger** | :octocat: :octocat: :octocat: 🐙 🐙 | sometimes need an extension cord|
 | **Coffee** |:octocat: :octocat: 🐙 🐙 🐙 |  |
