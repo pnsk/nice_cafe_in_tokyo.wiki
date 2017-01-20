@@ -17,6 +17,19 @@
 | **Coffee** |:octocat: :octocat: :octocat: 🐙 🐙 |  |
 | **Food** | :octocat: :octocat: 🐙 🐙 🐙 | good taste but I want more 😄  |
 
+## [WIRED TOKYO 1999](http://www.cafecompany.co.jp/en/brands/wired/shibuya_qfront/)
+
+- 10:00 open 26:00 closed
+- Many books and I can read them 🎉 
+ 
+|  | Stars | Description |
+| --- | --- | --- |
+| **Access** | :octocat: :octocat: :octocat: :octocat: :octocat: | 3mins 🚶 from Shibuya sta.   |
+| **Wi-Fi** | :octocat: :octocat: :octocat: :octocat: :octocat: | very nice 🎇  |
+| **Atmosphere for working** | :octocat: :octocat: :octocat: :octocat: :octocat: | |
+| **Charger** | :octocat: :octocat: :octocat: 🐙 🐙 | only at the bar seats 🤔  anyway, not all seats |
+| **Coffee** |:octocat: :octocat: :octocat: :octocat: 🐙 |  |
+| **Food** | - |   |
 
 ## [micro cosmos](http://microcosmos-tokyo.com/)
 
