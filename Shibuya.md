@@ -27,7 +27,7 @@
 | **Access** | :octocat: :octocat: :octocat: :octocat: :octocat:| 3mins 🚶 from Shibuya sta. |
 | **Wi-Fi** | :octocat: :octocat: :octocat: :octocat: :octocat: | very nice 🎇  |
 | **Atmosphere for working** | :octocat: :octocat: :octocat: :octocat: :octocat: | |
-| **Charger** | :octocat: :octocat: :octocat: 🐙 🐙 | only at the bar seats 🤔  anyway, not all seats |
+| **Charger** | :octocat: :octocat: :octocat: 🐙 🐙 | only at the bar seats 🤔?? |
 | **Coffee** |:octocat: :octocat: :octocat: :octocat: 🐙 |  |
 | **Food** | - |   |
 
