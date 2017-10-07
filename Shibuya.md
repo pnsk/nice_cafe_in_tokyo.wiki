@@ -62,3 +62,14 @@
 | **Charger** | :octocat: :octocat: :octocat: 🐙 🐙 | sometimes need an extension cord|
 | **Coffee** |:octocat: :octocat: 🐙 🐙 🐙 |  |
 | **Food** |  |   |
+
+## [Wired Tokyo 1999](http://www.cafecompany.co.jp/brands/wiredtokyo/1999_shibuya/)
+
+|  | Stars | Description |
+| --- | --- | --- |
+| **Access** | :octocat: :octocat: :octocat: :octocat: :octocat: | 3mins 🚶 from Shibuya sta. |
+| **Wi-Fi** | - | I forgot 🙇  |
+| **Atmosphere for working** | :octocat: :octocat: :octocat: :octocat: 🐙 | Good 👍  |
+| **Charger** | :octocat: :octocat: :octocat: 🐙 🐙 | only for the bar table |
+| **Coffee** |:octocat: :octocat: :octocat: 🐙 🐙 |  |
+| **Food** |  |   |
